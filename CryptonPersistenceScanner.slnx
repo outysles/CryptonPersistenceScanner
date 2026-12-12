@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Crypton.PersistenceScanner.Core/Crypton.PersistenceScanner.Core.csproj" />
+    <Project Path="src/CryptonPersistenceScanner/CryptonPersistenceScanner.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Crypton.PersistenceScanner.Tests/Crypton.PersistenceScanner.Tests.csproj" />
+  </Folder>
+</Solution>

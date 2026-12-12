@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Crypton Persistence Scanner: antrasit zemin, asit yeşili C, içinde çapa (kalıcılık) -->
+  <rect width="256" height="256" rx="28" fill="#1C1D1F"/>
+  <path fill="#A6FF00" d="M198.5,68.9 A92,92 0 1 0 198.5,187.1 L180.1,171.7 A68,68 0 1 1 180.1,84.3 Z"/>
+  <path fill="#E4E6EA" fill-rule="evenodd" d="M116,82 A12,12 0 1 0 140,82 A12,12 0 1 0 116,82 Z M122,82 A6,6 0 1 0 134,82 A6,6 0 1 0 122,82 Z"/>
+  <rect x="122" y="92" width="12" height="72" fill="#E4E6EA"/>
+  <rect x="108" y="102" width="40" height="9" fill="#E4E6EA"/>
+  <path fill="#E4E6EA" d="M98,138 A30,30 0 0 0 158,138 L150,138 A22,22 0 0 1 106,138 Z"/>
+</svg>
