@@ -1,9 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
-  <!-- Crypton Persistence Scanner: antrasit zemin, asit yeşili C, içinde çapa (kalıcılık) -->
-  <rect width="256" height="256" rx="28" fill="#1C1D1F"/>
-  <path fill="#A6FF00" d="M198.5,68.9 A92,92 0 1 0 198.5,187.1 L180.1,171.7 A68,68 0 1 1 180.1,84.3 Z"/>
-  <path fill="#E4E6EA" fill-rule="evenodd" d="M116,82 A12,12 0 1 0 140,82 A12,12 0 1 0 116,82 Z M122,82 A6,6 0 1 0 134,82 A6,6 0 1 0 122,82 Z"/>
-  <rect x="122" y="92" width="12" height="72" fill="#E4E6EA"/>
-  <rect x="108" y="102" width="40" height="9" fill="#E4E6EA"/>
-  <path fill="#E4E6EA" d="M98,138 A30,30 0 0 0 158,138 L150,138 A22,22 0 0 1 106,138 Z"/>
+  <path fill="#1C1D1F" fill-rule="evenodd" d="M28,0 H228 A28,28 0 0 1 256,28 V228 A28,28 0 0 1 228,256 H28 A28,28 0 0 1 0,228 V28 A28,28 0 0 1 28,0 Z"/>
+    <path fill="none" stroke="#3A3D42" stroke-width="4" d="M14,14 H242 V242 H14 Z"/>
+    <path fill="#A6FF00" fill-rule="evenodd" d="M188 76 L156 48 H100 L56 92 V164 L100 208 H156 L188 180 L162 160 L146 176 H112 L88 152 V104 L112 80 H146 L162 96 Z"/>
+    <path fill="#E4E6EA" fill-rule="evenodd" d="M117,104 A8,8 0 1 0 133,104 A8,8 0 1 0 117,104 Z M121,104 A4,4 0 1 0 129,104 A4,4 0 1 0 121,104 Z"/>
+    <path fill="#E4E6EA" fill-rule="evenodd" d="M122,112 H128 V156 H122 Z M112,119 H138 V124 H112 Z"/>
+    <path fill="#E4E6EA" fill-rule="evenodd" d="M101,136 A24,24 0 0 0 149,136 L143,136 A18,18 0 0 1 107,136 Z"/>
 </svg>
