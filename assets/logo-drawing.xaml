@@ -2,7 +2,9 @@
     <GeometryDrawing Brush="#1C1D1F" Geometry="M28,0 H228 A28,28 0 0 1 256,28 V228 A28,28 0 0 1 228,256 H28 A28,28 0 0 1 0,228 V28 A28,28 0 0 1 28,0 Z"/>
     <GeometryDrawing Geometry="M14,14 H242 V242 H14 Z"><GeometryDrawing.Pen><Pen Brush="#3A3D42" Thickness="4"/></GeometryDrawing.Pen></GeometryDrawing>
     <GeometryDrawing Brush="#A6FF00" Geometry="M188 76 L156 48 H100 L56 92 V164 L100 208 H156 L188 180 L162 160 L146 176 H112 L88 152 V104 L112 80 H146 L162 96 Z"/>
+                <DrawingGroup Transform="1.1,0,0,1.1,-13.5,-10.6">
     <GeometryDrawing Brush="#E4E6EA" Geometry="F0 M117,104 A8,8 0 1 0 133,104 A8,8 0 1 0 117,104 Z M121,104 A4,4 0 1 0 129,104 A4,4 0 1 0 121,104 Z"/>
     <GeometryDrawing Brush="#E4E6EA" Geometry="M122,112 H128 V156 H122 Z M112,119 H138 V124 H112 Z"/>
     <GeometryDrawing Brush="#E4E6EA" Geometry="M101,136 A24,24 0 0 0 149,136 L143,136 A18,18 0 0 1 107,136 Z"/>
+                </DrawingGroup>
 </DrawingGroup>
