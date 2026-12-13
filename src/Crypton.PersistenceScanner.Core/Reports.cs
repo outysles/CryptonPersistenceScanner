@@ -1,4 +1,4 @@
-using System.Net;
+﻿using System.Net;
 using System.Text;
 using System.Text.Encodings.Web;
 using System.Text.Json;
@@ -70,7 +70,7 @@ public static class Reports
         $"Orta: {d.Items.Count(i => i.Entry.Severity == Severity.Medium)}, Düşük: {d.Items.Count(i => i.Entry.Severity == Severity.Low)}, " +
         $"Bilgi: {d.Items.Count(i => i.Entry.Severity == Severity.Info)}";
 
-    private const string Disclaimer = "Bu rapor salt okunur bir envanterdir. Sezgisel işaretler incelemeye değer noktaları gösterir; araç bir kaydın zararlı olduğuna karar vermez.";
+    private const string Disclaimer = "Sezgisel işaretler incelemeye değer noktaları gösterir; araç bir kaydın zararlı olduğuna karar vermez.";
 
     public static string ToMarkdown(ReportData d)
     {
