@@ -85,7 +85,7 @@ public sealed class MainViewModel : ObservableObject
 
     public bool HasBaseline => _baseline != null;
     public string BaselineText => _baseline == null
-        ? "Referans yok — tüm kayıtlar gösteriliyor. Temiz bir sistemde \"Referans al\" ile başlayın."
+        ? "Referans yok — tüm kayıtlar gösteriliyor."
         : $"Referans: {_baselineSource} — {_baseline.Machine}, {_baseline.TakenAt:yyyy-MM-dd HH:mm}, {_baseline.Entries.Count} kayıt";
 
     public bool OnlyDiffs
@@ -160,14 +160,24 @@ public sealed class MainViewModel : ObservableObject
         get
         {
             if (_scan == null) return "Henüz tarama yapılmadı.";
-            var visible = View.Cast<DiffItem>().ToList();
-            return $"Gösterilen {visible.Count} / {_scan.Entries.Count} kayıt — Yüksek {visible.Count(r => r.Entry.Severity == Severity.High)}, " +
-                   $"Orta {visible.Count(r => r.Entry.Severity == Severity.Medium)}, Düşük {visible.Count(r => r.Entry.Severity == Severity.Low)}" +
-                   (_baseline != null ? $" · Yeni {visible.Count(r => r.Kind == DiffKind.New)}, Değişti {visible.Count(r => r.Kind == DiffKind.Changed)}, Kaldırıldı {visible.Count(r => r.Kind == DiffKind.Removed)}" : "");
+            return $"Gösterilen {ShownCount} / {_scan.Entries.Count} kayıt";
         }
     }
 
+    public bool HasScan => _scan != null;
+    public int ShownCount => _scan == null ? 0 : View.Cast<DiffItem>().Count();
+    public string ShownText => _scan == null ? "Henüz tarama yapılmadı." : $"Gösterilen {ShownCount} / {_scan.Entries.Count}";
+    public int HighCount => CountSev(Severity.High);
+    public int MediumCount => CountSev(Severity.Medium);
+    public int LowCount => CountSev(Severity.Low);
+    public int NewCount => CountKind(DiffKind.New);
+    public int ChangedCount => CountKind(DiffKind.Changed);
+    public int RemovedCount => CountKind(DiffKind.Removed);
+
     public string WarningsText => _scan == null || _scan.Warnings.Count == 0 ? "" : $"{_scan.Warnings.Count} uyarı (okunamayan konumlar)";
+
+    private int CountSev(Severity s) => _scan == null ? 0 : View.Cast<DiffItem>().Count(r => r.Entry.Severity == s);
+    private int CountKind(DiffKind k) => _scan == null || _baseline == null ? 0 : View.Cast<DiffItem>().Count(r => r.Kind == k);
 
     public void Start()
     {
@@ -273,7 +283,19 @@ public sealed class MainViewModel : ObservableObject
         RaiseSummary();
     }
 
-    private void RaiseSummary() => Raise(nameof(Summary));
+    private void RaiseSummary()
+    {
+        Raise(nameof(Summary));
+        Raise(nameof(HasScan));
+        Raise(nameof(ShownCount));
+        Raise(nameof(ShownText));
+        Raise(nameof(HighCount));
+        Raise(nameof(MediumCount));
+        Raise(nameof(LowCount));
+        Raise(nameof(NewCount));
+        Raise(nameof(ChangedCount));
+        Raise(nameof(RemovedCount));
+    }
 
     private bool Filter(object o)
     {
